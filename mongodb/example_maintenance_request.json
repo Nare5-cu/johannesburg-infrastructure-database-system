@@ -1,0 +1,25 @@
+{
+  "_id": "MR-1005",
+  "request_type": "pothole",
+  "status": "open",
+  "description": "Large pothole reported near a busy intersection",
+  "location": {
+    "suburb": "Soweto",
+    "ward": "Ward 22",
+    "gps": {
+      "latitude": -26.2485,
+      "longitude": 27.854
+    }
+  },
+  "citizen_submission": {
+    "channel": "mobile",
+    "photo_url": "example-photo.jpg",
+    "notes": "Pothole is affecting both lanes"
+  },
+  "technician_updates": [
+    {
+      "technician": "L. Mokoena",
+      "note": "Inspection required before repair team is assigned"
+    }
+  ]
+}
